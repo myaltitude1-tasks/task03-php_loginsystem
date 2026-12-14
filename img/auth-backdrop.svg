@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" fill="none">
+  <defs>
+    <pattern id="d" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="4.2" fill="#17143F" fill-opacity=".8"/></pattern>
+    <clipPath id="c"><circle cx="270" cy="250" r="84"/></clipPath>
+  </defs>
+  <circle cx="110" cy="840" r="270" fill="#3340E8" style="mix-blend-mode:multiply"/>
+  <circle cx="1510" cy="70" r="210" fill="#FF4FA3" style="mix-blend-mode:multiply"/>
+  <polygon points="1468.2,809.1 1411.7,817.6 1425.9,872.9 1380.0,839.0 1350.9,888.2 1342.4,831.7 1287.1,845.9 1321.0,800.0 1271.8,770.9 1328.3,762.4 1314.1,707.1 1360.0,741.0 1389.1,691.8 1397.6,748.3 1452.9,734.1 1419.0,780.0" fill="#FFD23F" style="mix-blend-mode:multiply"/>
+  <g clip-path="url(#c)" style="mix-blend-mode:multiply"><rect x="170" y="150" width="200" height="200" fill="url(#d)"/></g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMin slice">
+  <rect width="300" height="400" fill="#3340E8"/>
+  <ellipse cx="226" cy="112" rx="52" ry="41.6" transform="rotate(-18 226 112)" stroke="#F3F2FA" stroke-opacity="0.32" stroke-width="2.4" fill="none"/><ellipse cx="226" cy="112" rx="78" ry="62.4" transform="rotate(-18 226 112)" stroke="#F3F2FA" stroke-opacity="0.30" stroke-width="2.4" fill="none"/><ellipse cx="226" cy="112" rx="104" ry="83.2" transform="rotate(-18 226 112)" stroke="#F3F2FA" stroke-opacity="0.28" stroke-width="2.4" fill="none"/><ellipse cx="226" cy="112" rx="130" ry="104.0" transform="rotate(-18 226 112)" stroke="#F3F2FA" stroke-opacity="0.26" stroke-width="2.4" fill="none"/><ellipse cx="226" cy="112" rx="156" ry="124.8" transform="rotate(-18 226 112)" stroke="#F3F2FA" stroke-opacity="0.24" stroke-width="2.4" fill="none"/><ellipse cx="226" cy="112" rx="182" ry="145.6" transform="rotate(-18 226 112)" stroke="#F3F2FA" stroke-opacity="0.22" stroke-width="2.4" fill="none"/><ellipse cx="226" cy="112" rx="208" ry="166.4" transform="rotate(-18 226 112)" stroke="#F3F2FA" stroke-opacity="0.20" stroke-width="2.4" fill="none"/><ellipse cx="226" cy="112" rx="234" ry="187.2" transform="rotate(-18 226 112)" stroke="#F3F2FA" stroke-opacity="0.18" stroke-width="2.4" fill="none"/><ellipse cx="226" cy="112" rx="260" ry="208.0" transform="rotate(-18 226 112)" stroke="#F3F2FA" stroke-opacity="0.16" stroke-width="2.4" fill="none"/>
+  <circle cx="226" cy="112" r="30" fill="#17143F"/>
+  <g stroke="#F3F2FA" stroke-width="2.4" stroke-linecap="round" opacity=".7">
+    <line x1="30" y1="40" x2="30" y2="62"/><line x1="19" y1="51" x2="41" y2="51"/>
+    <line x1="30" y1="232" x2="30" y2="254"/><line x1="19" y1="243" x2="41" y2="243"/>
+  </g>
+</svg>

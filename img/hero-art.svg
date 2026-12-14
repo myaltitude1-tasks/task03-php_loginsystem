@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" fill="none">
+  <defs>
+    <pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="7.5" cy="7.5" r="3.6" fill="#3340E8"/>
+    </pattern>
+    <clipPath id="dotclip"><circle cx="430" cy="395" r="92"/></clipPath>
+  </defs>
+  <!-- the page -->
+  <g transform="rotate(-7 290 250)">
+    <rect x="160" y="78" width="270" height="350" rx="20" fill="#3340E8"/>
+    <rect x="190" y="112" width="120" height="30" rx="8" fill="#F3F2FA"/>
+    <line x1="190" y1="168" x2="340" y2="168" stroke="#F3F2FA" stroke-width="11" stroke-linecap="round" opacity=".92"/><line x1="190" y1="206" x2="360" y2="206" stroke="#F3F2FA" stroke-width="11" stroke-linecap="round" opacity=".92"/><line x1="190" y1="236" x2="310" y2="236" stroke="#F3F2FA" stroke-width="11" stroke-linecap="round" opacity=".92"/><line x1="190" y1="266" x2="350" y2="266" stroke="#F3F2FA" stroke-width="11" stroke-linecap="round" opacity=".92"/><line x1="190" y1="296" x2="280" y2="296" stroke="#F3F2FA" stroke-width="11" stroke-linecap="round" opacity=".92"/><line x1="190" y1="326" x2="330" y2="326" stroke="#F3F2FA" stroke-width="11" stroke-linecap="round" opacity=".92"/>
+  </g>
+  <!-- inks that overprint the page -->
+  <circle cx="405" cy="160" r="122" fill="#FF4FA3" style="mix-blend-mode:multiply"/>
+  <polygon points="252.1,404.8 193.4,413.7 208.2,471.2 160.4,436.0 130.2,487.1 121.3,428.4 63.8,443.2 99.0,395.4 47.9,365.2 106.6,356.3 91.8,298.8 139.6,334.0 169.8,282.9 178.7,341.6 236.2,326.8 201.0,374.6" fill="#FFD23F" style="mix-blend-mode:multiply"/>
+  <g clip-path="url(#dotclip)" style="mix-blend-mode:multiply"><rect x="330" y="300" width="200" height="200" fill="url(#dots)"/></g>
+  <!-- squiggle -->
+  <path d="M30 470 q 24 -34 48 0 t 48 0 t 48 0 t 48 0 t 48 0" stroke="#17143F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- registration mark -->
+  <g stroke="#17143F" stroke-width="2.5" stroke-linecap="round">
+    <circle cx="70" cy="80" r="15"/><line x1="70" y1="52" x2="70" y2="108"/><line x1="42" y1="80" x2="98" y2="80"/>
+  </g>
+  <!-- small sparks -->
+  <polygon points="516.0,300.0 503.5,303.5 500.0,316.0 496.5,303.5 484.0,300.0 496.5,296.5 500.0,284.0 503.5,296.5" fill="#17143F"/>
+  <polygon points="51.0,250.0 42.5,252.5 40.0,261.0 37.5,252.5 29.0,250.0 37.5,247.5 40.0,239.0 42.5,247.5" fill="#FF4FA3"/>
+</svg>
