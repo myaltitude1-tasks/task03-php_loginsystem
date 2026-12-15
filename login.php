@@ -3,7 +3,7 @@ include_once 'header.php'
 ?>
 
 <section class="signup-form">
-  <h2>Sign Up</h2>
+  <h2>Login</h2>
   <div class="signup-form-from">
     <form action="includes/login.inc.php" method="post">
       <input type="text" name="uid" placeholder="Username/Email...">
