@@ -1,0 +1,8 @@
+{
+  "name": "learning/blogs-login-system",
+  "description": "A PHP login system with password reset emails sent through SMTP.",
+  "type": "project",
+  "require": {
+    "phpmailer/phpmailer": "^7.5"
+  }
+}

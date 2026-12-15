@@ -1,5 +1,8 @@
 <?php
-session_start();
+// Only start a session if profile.php (or another page) has not started one already.
+if (session_status() === PHP_SESSION_NONE) {
+  session_start();
+}
 ?>
 
 <!DOCTYPE html>

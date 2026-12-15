@@ -1,3 +1,8 @@
+/* ==========================================================
+   reset.css
+   A small modern reset. It removes browser default spacing so
+   that style.css starts from a clean slate.
+   ========================================================== */
 
 *,
 *::before,

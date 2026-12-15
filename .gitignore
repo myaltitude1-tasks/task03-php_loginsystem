@@ -1,0 +1,7 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+CHANGES.txt
+# Composer-installed dependencies
+/vendor/

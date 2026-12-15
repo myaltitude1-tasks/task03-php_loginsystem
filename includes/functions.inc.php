@@ -116,7 +116,7 @@ function loginUser($conn, $username, $pwd)
     session_start();
     $_SESSION["userid"] = $uidExist["usersId"];
     $_SESSION["useruid"] = $uidExist["usersUid"];
-    header("location: ../index.php");
+    header("location: ../profile.php");
     exit();
   }
 }

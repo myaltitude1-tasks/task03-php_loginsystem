@@ -1,0 +1,14 @@
+# Prevent browser access to local environment files.
+<IfModule mod_authz_core.c>
+  <FilesMatch "^\.env(?:\..*)?$">
+    Require all denied
+  </FilesMatch>
+</IfModule>
+
+# Compatibility with older Apache 2.2 configurations.
+<IfModule !mod_authz_core.c>
+  <FilesMatch "^\.env(?:\..*)?$">
+    Order allow,deny
+    Deny from all
+  </FilesMatch>
+</IfModule>

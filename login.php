@@ -8,6 +8,7 @@ include_once 'header.php'
     <form action="includes/login.inc.php" method="post">
       <input type="text" name="uid" placeholder="Username/Email...">
       <input type="password" name="pwd" placeholder="Password...">
+      <a class="form-link" href="forgot-password.php">Forgot your password?</a>
       <button type="submit" name="submit">Login</button>
     </form>
   </div>
@@ -19,7 +20,10 @@ include_once 'header.php'
     } else
      if ($err === "wronglogin") {
       echo "<p>Incorrect login credential </p>";
-    } 
+    } else
+     if ($err === "none") {
+      echo "<p>Password changed! You can log in now. </p>";
+    }
   }
   ?>
 </section>
